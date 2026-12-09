@@ -1,117 +1,69 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1338f4">
-  <meta name="description" content="Speedstu. Personal experiments in game AI, simulation and GPU computing.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="speedstu.">
-  <meta property="og:description" content="Personal experiments in game AI, simulation and GPU computing.">
-  <meta property="og:image" content="https://speedstu.tech/assets/hero-rafale.webp">
-  <link rel="canonical" href="https://speedstu.tech/">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/barlow-condensed.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/rafale-flight.webp" as="image">
-  <link rel="stylesheet" href="motion.css?v=1">
-  <script src="motion.js?v=1" defer></script>
-  <title>speedstu.</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101113">
+<meta name="description" content="Find the right local language model for your Radeon GPU. Explore an independent CUDA compatibility stack for AMD on Windows.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Speedstu — Local AI & GPU computing">
+<meta property="og:description" content="Find your local LLM. Explore CUDA compatibility on AMD Windows.">
+<meta property="og:url" content="https://speedstu.tech/">
+<link rel="canonical" href="https://speedstu.tech/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<title>Speedstu — Local AI & GPU computing</title>
+<style>
+:root{color-scheme:dark;--bg:#101113;--panel:#16181c;--line:#303238;--ink:#f4f4f2;--muted:#a9adb5;--red:#ff6659;--cyan:#a7d7fd;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:5px}a:hover{color:white}button{font:inherit;color:inherit;cursor:pointer}h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.05;letter-spacing:-.045em}h1{font-size:clamp(3rem,7.3vw,6.6rem);font-weight:690}h2{font-size:clamp(2.15rem,4.6vw,4.15rem);font-weight:650}h3{font-size:1.3rem;letter-spacing:-.025em}p{color:var(--muted)}[hidden]{display:none!important}.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}.mono,.eyebrow,.index,.tag{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.73rem;letter-spacing:.065em}.eyebrow{color:var(--red);text-transform:uppercase;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:20px;height:1px;background:currentColor}.skip{position:absolute;left:16px;top:-100px;background:white;color:black;padding:10px;z-index:10}.skip:focus{top:12px}.header{position:sticky;top:0;z-index:3;background:#101113;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:20px}.brand{font-size:1.7rem;font-weight:800;letter-spacing:-.085em;line-height:1}.brand b{color:var(--red)}nav{display:flex;align-items:center;gap:25px;font-size:.85rem;font-weight:600;color:var(--muted)}nav a:hover{color:var(--ink)}.lang{border:1px solid var(--line);background:transparent;border-radius:6px;padding:5px 9px;font-size:.75rem}.btn{display:inline-flex;justify-content:center;align-items:center;gap:18px;min-height:50px;padding:11px 20px;border:1px solid var(--line);border-radius:7px;font-size:.87rem;font-weight:700;transition:background .18s,border-color .18s}.btn.primary{background:var(--ink);color:#111}.btn.primary:hover{background:#d7e9f7;border-color:#d7e9f7}.btn.secondary:hover{background:#24272c;border-color:#666}.hero{padding:104px 0 70px;position:relative;overflow:hidden}.hero .wrap{position:relative}.hero h1{max-width:1000px;margin:22px 0 24px}.hero h1 span{display:block;color:var(--muted)}.hero .lead{max-width:640px;font-size:clamp(1.05rem,2vw,1.3rem)}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.hero-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:68px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted)}.hero-bottom .mono{color:var(--muted)}.status{display:inline-flex;align-items:center;gap:8px}.status:before{content:"";width:7px;height:7px;background:var(--red);border-radius:50%}.project{padding:76px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}.index{color:var(--muted)}.feature{display:grid;grid-template-columns:1fr 1.08fr;gap:48px;align-items:center}.copy h2{margin-bottom:20px}.copy p{font-size:1.05rem;max-width:530px}.copy .sub{font-size:.84rem;margin-top:18px}.tag{display:inline-block;padding:5px 9px;border:1px solid var(--line);border-radius:4px;color:var(--muted);text-transform:uppercase}.tags{display:flex;gap:6px;flex-wrap:wrap;margin:20px 0}.visual{border:1px solid #3a3c44;border-radius:12px;background:#14161a;overflow:hidden;min-width:0}.window{display:flex;align-items:center;justify-content:space-between;padding:15px 20px;border-bottom:1px solid var(--line);font-size:.74rem;color:var(--muted)}.dots{display:flex;gap:5px}.dots i{display:block;width:7px;height:7px;border-radius:50%;background:#51545c}.dots i:first-child{background:var(--red)}.mock{padding:24px}.mock .mocktitle{font-weight:700;font-size:1.35rem;letter-spacing:-.035em;margin-bottom:16px}.fields{display:grid;grid-template-columns:1.25fr 1fr;gap:10px}.field{padding:13px;border:1px solid var(--line);border-radius:6px;min-width:0}.field span,.step span{display:block;color:var(--muted);font-size:.69rem}.field strong{font-size:.86rem;font-weight:650;overflow-wrap:anywhere}.flow{margin-top:19px;border-top:1px solid var(--line);padding-top:16px}.step{display:grid;grid-template-columns:27px 1fr;gap:12px;align-items:center;margin:10px 0}.step b{width:26px;height:26px;display:grid;place-items:center;background:#262a31;color:var(--cyan);font-size:.75rem;border-radius:5px}.step strong{font-size:.84rem}.mocknote{border-top:1px solid var(--line);padding:12px 20px;font-size:.72rem;color:var(--muted)}.gpu{position:relative;background:#15171a}.gpu img{display:block;width:100%;height:auto;max-height:300px;object-fit:contain;object-position:center;padding:22px}.gpu figcaption{padding:12px 16px;border-top:1px solid var(--line);font-size:.72rem;color:var(--muted)}.gpu figcaption a{text-decoration:underline}.pipeline{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:7px;padding:18px;border-top:1px solid var(--line)}.pipe{border:1px solid var(--line);border-radius:5px;padding:10px 6px;text-align:center;font-size:.78rem;font-weight:650}.arrow{color:var(--red)}.evidence{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:35px}.proof{padding:22px;border:1px solid var(--line);border-radius:9px;background:var(--panel)}.proof strong{display:block;font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.15;letter-spacing:-.045em;margin:8px 0}.proof p{font-size:.82rem}.proof .mono{color:var(--red)}.source{margin-top:12px;font-size:.8rem;color:var(--muted)}.source a,.textlink{text-decoration:underline;text-underline-offset:3px}.details{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:38px}.detail{border-top:1px solid var(--line);padding-top:18px}.detail h3{margin-bottom:10px}.detail p{font-size:.9rem}.links{display:flex;gap:15px;flex-wrap:wrap;margin-top:14px;font-size:.82rem}.links a{text-decoration:underline;text-underline-offset:3px}.end{padding:64px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:24px}.end h2{font-size:clamp(1.85rem,3vw,3rem)}.end p{margin-top:10px}.footer{border-top:1px solid var(--line);padding:28px 0 34px}.footer .wrap{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}.footer p{font-size:.75rem;max-width:530px}.footer a:not(.brand){font-size:.82rem;color:var(--muted)}
+@media(max-width:850px){.hero{padding:76px 0 45px}.feature{grid-template-columns:1fr;gap:28px}.hero-bottom{margin-top:45px}.project{padding:52px 0}.copy p{max-width:100%}}
+@media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{min-height:64px;gap:10px}.brand{font-size:1.45rem}nav{gap:12px;font-size:.75rem}.nav-github{display:none}.hero{padding:58px 0 38px}.hero h1{font-size:clamp(2.7rem,11vw,4.3rem)}.hero-bottom{align-items:flex-start;flex-direction:column;gap:8px}.actions .btn{flex:1 1 auto}.project{padding:40px 0}.section-head{margin-bottom:23px}.mock{padding:16px}.window{padding:12px 14px}.fields{grid-template-columns:1fr 1fr}.evidence,.details{grid-template-columns:1fr}.proof{padding:17px}.end{flex-direction:column;align-items:flex-start;padding:42px 0}.pipeline{padding:12px;gap:4px}.pipe{font-size:.68rem}.footer .wrap{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
 </head>
 <body>
-  <a class="skip" href="#work" data-fr="Aller aux projets">Skip to projects</a>
-  <header class="header">
-    <a class="logo" href="#home" aria-label="Speedstu">speedstu.</a>
-    <nav aria-label="Main navigation" data-fr-label="Navigation principale">
-      <a href="#work" data-fr="Projets">Projects</a>
-      <a href="#about" data-fr="À propos">About</a>
-      <button type="button" id="language" aria-label="Passer au français" data-fr-label="Switch to English" hidden>FR</button>
-      <a class="header-github" href="https://github.com/Speedstu" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
-  <main>
-    <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero-stage" id="flight">
-        <div class="hero-wash" aria-hidden="true"></div>
-        <p class="hero-caption" data-fr="Simulation. Bots. Expériences.">Simulation. Bots. Experiments.</p>
-        <h1 id="hero-title"><span class="hero-first">SPEED</span><span class="hero-second">TYPE SHIT<span class="stop">.</span></span></h1>
-        <div class="jet-shadow" aria-hidden="true"></div>
-        <img class="jet" src="assets/rafale-flight.webp" alt="Dassault Rafale" width="1579" height="900" fetchpriority="high">
-        <div class="hero-bottom">
-          <p data-fr="Mes projets personnels autour des bots de jeu, de la simulation et des GPU.">My personal projects in game bots, simulation and GPU computing.</p>
-          <a href="#work" class="explore"><span data-fr="Explorer les projets">Explore projects</span><span class="circle-arrow" aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="work" id="work" aria-labelledby="work-title">
-      <div class="work-heading inset">
-        <h2 id="work-title" data-fr="Les projets">Selected projects</h2>
-        <p data-fr="Ce sur quoi je travaille.">What I’m working on.</p>
-      </div>
-      <article class="project project-rl" id="velocityrl">
-        <div class="project-visual">
-          <img src="assets/rocketleague-real.webp" width="1920" height="1080" alt="Rocket League gameplay" data-fr-alt="Capture du jeu Rocket League" loading="lazy" decoding="async">
-          <span class="image-note" data-fr="Visuel du jeu Rocket League">Rocket League game imagery</span>
-          <span class="project-word" aria-hidden="true">VELOCITY</span>
-        </div>
-        <div class="project-info inset">
-          <div class="project-meta"><span>Rocket League</span><span data-fr="Code privé">Private code</span></div>
-          <h3>VelocityRL</h3>
-          <p data-fr="J’entraîne des bots Rocket League en auto-jeu dans RocketSim. J’y compare PPO et V-trace.">I train Rocket League bots through self-play in RocketSim, where I compare PPO and V-trace.</p>
-          <p class="technology">RocketSim / RLGym / Python / C++</p>
-        </div>
-      </article>
-      <article class="project project-tm" id="tm2020">
-        <div class="project-visual">
-          <img src="assets/trackmania-real.webp" width="1920" height="1080" alt="Trackmania 2020 gameplay" data-fr-alt="Capture du jeu Trackmania 2020" loading="lazy" decoding="async">
-          <span class="image-note" data-fr="Visuel du jeu Trackmania">Trackmania game imagery</span>
-          <span class="project-word" aria-hidden="true">SIMULATE</span>
-        </div>
-        <div class="project-info inset">
-          <div class="project-meta"><span>Trackmania</span><span>C++ / Rust</span></div>
-          <h3>TM2020-Sim</h3>
-          <p data-fr="Un simulateur Trackmania pour tester la physique, les trajectoires et les contrôleurs de course hors du jeu.">A Trackmania simulator for testing physics, trajectories and racing controllers outside the game.</p>
-          <a class="repo-link" href="https://github.com/Speedstu/TM2020-Sim-V1" target="_blank" rel="noopener noreferrer"><span data-fr="Ouvrir le dépôt">Explore the source</span><span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-      <article class="project project-gpu" id="cuda">
-        <div class="project-visual">
-          <span class="gpu-word" aria-hidden="true">COMPUTE</span>
-          <img src="assets/radeon-rx9060xt.webp" width="1200" height="1000" alt="PowerColor Radeon RX 9060 XT" loading="lazy" decoding="async">
-          <a class="image-note" href="https://commons.wikimedia.org/wiki/File:AMD_Radeon_RX9060XT.png" target="_blank" rel="noopener noreferrer">Padgriffin / CC BY 4.0 ↗</a>
-        </div>
-        <div class="project-info inset">
-          <div class="project-meta"><span>AMD / Windows</span><span>ZLUDA / HIP</span></div>
-          <h3 data-fr="CUDA sur AMD">CUDA on AMD</h3>
-          <p data-fr="Je teste quels programmes CUDA tournent sur des GPU AMD sous Windows et je vérifie leurs résultats.">I test which CUDA workloads run on AMD GPUs under Windows and check that the results hold up.</p>
-          <a class="repo-link" href="https://github.com/Speedstu/CUDA-for-AMD-Windows" target="_blank" rel="noopener noreferrer"><span data-fr="Ouvrir le dépôt">Explore the source</span><span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-      <div class="more inset" id="more">
-        <h2 data-fr="Et aussi.">Also building.</h2>
-        <div class="repo-list">
-          <a href="https://github.com/Speedstu/RocketLearnNative" target="_blank" rel="noopener noreferrer"><span>RocketLearnNative</span><span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/Speedstu/EvilRLBot" target="_blank" rel="noopener noreferrer"><span>EvilRLBot</span><span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/Speedstu/infinite-airdribble-rocket-league-bot" target="_blank" rel="noopener noreferrer"><span>Infinite Airdribble</span><span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="about inset" id="about" aria-labelledby="about-title">
-      <div id="intro"><h2 id="about-title" data-fr="Dans l’atelier.">Behind the scenes.</h2></div>
-      <div class="about-copy">
-        <p id="expertise" data-fr="Je travaille surtout en C++, Rust et Python. Pour entraîner des bots ou tester des contrôleurs, j’utilise la simulation afin de comparer les résultats sans relancer le jeu à chaque essai.">I mainly work in C++, Rust and Python. For bot training and controller tests, simulation lets me compare results without relaunching the game for each run.</p>
-        <div class="music">
-          <span data-fr="À écouter">On rotation</span>
-          <a href="https://music.youtube.com/@luvmewhileyukan" target="_blank" rel="noopener noreferrer">luvmewhileyukan ↗</a>
-          <a href="https://music.youtube.com/watch?v=a2WSQEEEThc" target="_blank" rel="noopener noreferrer" data-fr="Écouter le morceau ↗">Listen to the track ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="footer inset" id="contact">
-    <a class="footer-link" href="https://github.com/Speedstu" target="_blank" rel="noopener noreferrer">MY GITHUB<span aria-hidden="true">↗</span></a>
-    <div class="footer-bottom"><a class="logo" href="#home">speedstu.</a><a href="#home" data-fr="Retour en haut ↑">Back to top ↑</a></div>
-  </footer>
-</body>
-</html>
+<a class="skip" href="#main" data-fr="Aller au contenu">Skip to content</a>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#home" aria-label="Speedstu">speedstu<b>.</b></a>
+<nav aria-label="Main navigation"><a href="#llm">LLM</a><a href="#cuda">CUDA / AMD</a><a class="nav-github" href="https://github.com/Speedstu">GitHub ↗</a><button type="button" class="lang" id="language" aria-label="Passer au français" hidden>FR</button></nav>
+</div></header>
+<main id="main">
+<section class="hero" id="home"><div class="wrap">
+<p class="eyebrow" data-fr="IA locale / Calcul GPU">Local AI / GPU computing</p>
+<h1><span style="color:inherit" data-fr="L’IA sur votre">AI on your</span><span data-fr="propre matériel.">own hardware.</span></h1>
+<p class="lead" data-fr="Trouvez le modèle de langage adapté à votre GPU Radeon. Explorez une pile de compatibilité CUDA pour AMD sous Windows, avec des résultats documentés.">Find the language model that fits your Radeon GPU. Explore a CUDA compatibility stack for AMD on Windows, backed by documented results.</p>
+<div class="actions"><a class="btn primary" href="https://llm.speedstu.tech/"><span data-fr="Trouver mon LLM">Find my LLM</span><span aria-hidden="true">↗</span></a><a class="btn secondary" href="#cuda"><span data-fr="Explorer CUDA sur AMD">Explore CUDA on AMD</span><span aria-hidden="true">↓</span></a></div>
+<div class="hero-bottom"><span class="mono status" data-fr="Développement indépendant">Independent development</span><span class="mono" data-fr="02 / PROJETS COMPLÉMENTAIRES">02 / COMPLEMENTARY PROJECTS</span></div>
+</div></section>
+<section class="project" id="llm" aria-labelledby="llm-title"><div class="wrap">
+<div class="section-head"><p class="eyebrow" data-fr="01 / Outil interactif">01 / Interactive tool</p><span class="index">LLM.SPEEDSTU.TECH</span></div>
+<div class="feature"><div class="copy">
+<h2 id="llm-title">Find My Best LLM<span style="color:var(--red)">.</span></h2>
+<p data-fr="Choisissez votre carte graphique, votre système et votre usage. Comparez les modèles locaux selon leur mémoire estimée avant de les télécharger.">Choose your graphics card, operating system and workload. Compare local models by estimated memory usage before you download.</p>
+<div class="tags"><span class="tag">Radeon</span><span class="tag" data-fr="Estimation VRAM">VRAM estimates</span><span class="tag">Windows / Linux</span></div>
+<div class="actions"><a class="btn primary" href="https://llm.speedstu.tech/"><span data-fr="Ouvrir le comparateur">Open the model finder</span><span aria-hidden="true">↗</span></a></div>
+<p class="sub" data-fr="Le calcul se fait dans votre navigateur. L’outil estime la mémoire, pas la vitesse ni la qualité des modèles.">Calculations run in your browser. The tool estimates memory, not model speed or quality.</p>
+</div><div class="visual" aria-label="Illustrative model finder workflow">
+<div class="window"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>llm.speedstu.tech</span><span class="mono">01</span></div>
+<div class="mock"><div class="mocktitle" data-fr="Quel modèle tient sur votre GPU ?">Which model fits your GPU?</div>
+<div class="fields"><div class="field"><span data-fr="Carte graphique">Graphics card</span><strong>AMD Radeon</strong></div><div class="field"><span data-fr="Mémoire">Memory</span><strong data-fr="Budget VRAM">VRAM budget</strong></div><div class="field"><span data-fr="Utilisation">Workload</span><strong data-fr="Chat / Code / Raisonnement">Chat / Code / Reasoning</strong></div><div class="field"><span data-fr="Contexte">Context</span><strong data-fr="Longueur réglable">Adjustable length</strong></div></div>
+<div class="flow"><div class="step"><b>01</b><div><strong data-fr="Estimer la mémoire">Estimate memory</strong><span>Q4_K_M + KV cache</span></div></div><div class="step"><b>02</b><div><strong data-fr="Comparer les modèles">Compare models</strong><span data-fr="Selon votre usage">Ranked for your workload</span></div></div><div class="step"><b>03</b><div><strong data-fr="Vérifier le moteur d’inférence">Check runtime support</strong><span>Vulkan / HIP / ZLUDA</span></div></div></div></div>
+<div class="mocknote" data-fr="Schéma du parcours utilisateur — ouvrez l’outil pour obtenir de vrais résultats.">Illustrative workflow — open the tool for actual recommendations.</div></div></div>
+</div></section>
+<section class="project" id="cuda" aria-labelledby="cuda-title"><div class="wrap">
+<div class="section-head"><p class="eyebrow" data-fr="02 / Calcul GPU">02 / GPU computing</p><span class="index">OPEN SOURCE / MIT</span></div>
+<div class="feature"><div class="copy"><h2 id="cuda-title">CUDA for AMD<br>on Windows<span style="color:var(--red)">.</span></h2>
+<p data-fr="Une pile de compatibilité reproductible fondée sur ZLUDA et AMD ROCm/HIP. Exécutez des applications ciblant CUDA sur certains GPU Radeon et vérifiez que les calculs sont réellement corrects.">A reproducible compatibility stack built on ZLUDA and AMD ROCm/HIP. Run selected CUDA-targeted workloads on Radeon GPUs and verify that the results are actually correct.</p>
+<div class="tags"><span class="tag">Windows x64</span><span class="tag">ZLUDA</span><span class="tag">ROCm / HIP</span></div>
+<div class="actions"><a class="btn primary" href="https://github.com/Speedstu/CUDA-for-AMD-Windows"><span data-fr="Voir le code source">View source on GitHub</span><span aria-hidden="true">↗</span></a><a class="btn secondary" href="https://github.com/Speedstu/CUDA-for-AMD-Windows/blob/main/docs/README.md" data-fr="Documentation">Documentation</a></div>
+<p class="sub" data-fr="Compatibilité partielle, selon le GPU et la charge. Ce projet n’est pas une implémentation complète de CUDA.">Partial compatibility, dependent on GPU and workload. This is not a complete CUDA implementation.</p></div>
+<div class="visual gpu"><div class="window"><span>REFERENCE HARDWARE</span><span class="mono">GFX1200</span></div><figure><img src="assets/radeon-rx9060xt.webp" width="1200" height="1000" alt="PowerColor Radeon RX 9060 XT" loading="lazy" decoding="async"><figcaption>Radeon RX 9060 XT · <a href="https://commons.wikimedia.org/wiki/File:AMD_Radeon_RX9060XT.png">Padgriffin / CC BY 4.0 ↗</a></figcaption></figure><div class="pipeline" aria-label="Simplified compatibility architecture"><div class="pipe">CUDA app</div><span class="arrow" aria-hidden="true">→</span><div class="pipe">ZLUDA</div><span class="arrow" aria-hidden="true">→</span><div class="pipe">AMD HIP</div></div></div></div>
+<div class="evidence"><article class="proof"><span class="mono" data-fr="RÉFÉRENCE VALIDÉE">VALIDATED REFERENCE</span><strong>RX 9060 XT</strong><p data-fr="gfx1200 · GPU de développement et de validation du projet.">gfx1200 · Project development and integration validation GPU.</p></article><article class="proof"><span class="mono" data-fr="SGEMM FP32 / V7 EXP.">FP32 SGEMM / EXP. V7</span><strong>97.8–99.6%</strong><p data-fr="Débit relatif à HIP/rocBLAS sur le même GPU, pour trois tailles de matrices testées.">Throughput relative to direct HIP/rocBLAS on the same GPU, across three tested matrix sizes.</p></article><article class="proof"><span class="mono" data-fr="LLAMA.CPP / TEST V7">LLAMA.CPP / V7 SMOKE</span><strong>6/6</strong><p data-fr="Couches déportées sur le GPU pour un modèle testé avec llama.cpp b10978.">Layers offloaded to the GPU for one tested model with llama.cpp b10978.</p></article></div>
+<p class="source"><span data-fr="Résultats rapportés dans le dépôt, spécifiques aux configurations testées.">Repository-reported results, specific to tested configurations.</span> <a href="https://github.com/Speedstu/CUDA-for-AMD-Windows/blob/main/docs/BENCHMARKS.md" data-fr="Méthodologie ↗">Benchmark methodology ↗</a> · <a href="https://github.com/Speedstu/CUDA-for-AMD-Windows/blob/main/docs/LLAMA_CPP.md">llama.cpp ↗</a></p>
+<div class="details"><article class="detail"><h3 data-fr="La justesse avant tout">Correctness first</h3><p data-fr="Les tests distinguent une sortie correcte, un résultat incorrect, un délai dépassé et une fonctionnalité non prise en charge.">Tests distinguish correct output, incorrect output, timeouts and unsupported features.</p><div class="links"><a href="https://github.com/Speedstu/CUDA-for-AMD-Windows/blob/main/docs/VALIDATION.md" data-fr="Validation ↗">Validation ↗</a><a href="https://github.com/Speedstu/CUDA-for-AMD-Windows/blob/main/docs/ARCHITECTURE.md" data-fr="Architecture ↗">Architecture ↗</a></div></article><article class="detail"><h3 data-fr="Compatibilité transparente">Transparent compatibility</h3><p data-fr="RX 9060 XT : référence validée. RX 9070 XT : validation externe. Radeon 890M : validation communautaire partielle.">RX 9060 XT: validated reference. RX 9070 XT: external validation. Radeon 890M: partial community validation.</p><div class="links"><a href="https://github.com/Speedstu/CUDA-for-AMD-Windows/blob/main/docs/COMPATIBILITY.md" data-fr="Compatibilité détaillée ↗">Compatibility details ↗</a><a href="https://github.com/Speedstu/CUDA-for-AMD-Windows/issues" data-fr="Signaler un problème ↗">Report an issue ↗</a></div></article></div>
+</div></section>
+<div class="wrap end"><div><h2 data-fr="Découvrez ce que votre GPU peut faire.">Explore what your GPU can do.</h2><p data-fr="De la sélection d’un modèle local à l’expérimentation CUDA sur Radeon.">From choosing a local model to exploring CUDA compatibility on Radeon.</p></div><a class="btn primary" href="https://llm.speedstu.tech/"><span data-fr="Trouver mon LLM">Find my LLM</span><span aria-hidden="true">↗</span></a></div>
+</main><footer class="footer"><div class="wrap"><a class="brand" href="#home">speedstu<b>.</b></a><p data-fr="Projets indépendants, non affiliés à AMD ou NVIDIA. Les marques appartiennent à leurs propriétaires.">Independent projects, not affiliated with AMD or NVIDIA. Trademarks belong to their owners.</p><a href="https://github.com/Speedstu">GitHub ↗</a></div></footer>
+<script>
+(()=>{const b=document.getElementById('language');const entries=[...document.querySelectorAll('[data-fr]')].map(e=>[e,e.textContent]);const titles={en:'Speedstu — Local AI & GPU computing',fr:'Speedstu — IA locale et calcul GPU'};const nav=document.querySelector('nav');let lang='en';try{if(localStorage.getItem('speedstu-language')==='fr')lang='fr'}catch{}function set(l){lang=l;document.documentElement.lang=l;document.title=titles[l];for(const [e,en] of entries)e.textContent=l==='fr'?e.dataset.fr:en;b.textContent=l==='fr'?'EN':'FR';b.setAttribute('aria-label',l==='fr'?'Switch to English':'Passer au français');nav.setAttribute('aria-label',l==='fr'?'Navigation principale':'Main navigation');try{localStorage.setItem('speedstu-language',l)}catch{}}b.hidden=false;b.addEventListener('click',()=>set(lang==='en'?'fr':'en'));set(lang)})();
+</script>
+</body></html>
