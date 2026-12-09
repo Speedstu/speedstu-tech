@@ -20,7 +20,7 @@ h2 { font-size:clamp(2rem,3vw,3rem); font-weight:300; line-height:1.15; }
 .track { width:32%; height:4px; background:#47627b; }
 .track i { display:block; width:63%; height:100%; background:#abc2d7; }
 .sample-note { font-size:.85rem; margin-top:.75rem; }
-.gpu img { width:100%; height:clamp(15rem,25vw,23rem); display:block; object-fit:contain; padding:1.8rem; background:#0b1e33; }
+.gpu img { width:100%; height:clamp(15rem,25vw,23rem); display:block; object-fit:cover; object-position:50% 52%; padding:0; background:#0b1e33; }
 .gpu figcaption { padding:.85rem 1.2rem; font-size:.85rem; color:var(--soft); border-top:1px solid var(--rule); }
 .resources { display:grid; grid-template-columns:1fr 1.08fr; gap:3rem; padding:4rem 0; border-top:1px solid var(--rule); }
 .resource-list a { display:flex; justify-content:space-between; gap:1rem; text-decoration:none; padding:1rem 0; border-bottom:1px solid var(--rule); }
